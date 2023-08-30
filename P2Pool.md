@@ -41,7 +41,7 @@ In the `host` you have two options:
 
 The `zmq port` and `rpc port` has to be changed according to the node you select.
 
-The `mini` variable selects on which sidechain you will mine. It is generaly recommended you keep that to true, unless you have over CHANGE kh/s. Basically unless your a large "farm" just stick to the mini sidechain.
+The `mini` variable selects on which sidechain you will mine. It is generaly recommended you keep that to true, unless you have at least 16 kh/s. Basically unless your a very good computer just stick to the mini sidechain.
 
 If you want to limit the ram requirements of your p2pool node you can set `lightmode` to true. The same applies to `nocache`.
 
