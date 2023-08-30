@@ -25,8 +25,8 @@ The next file is the p2pool config file. It should be saved as `p2pool_config.js
     "rpcport": "18081",
     "zmqport": "18083",
     "mini": true,
-    "lightmode": false,
-    "norandomx": true,
+    "lightmode": true,
+    "norandomx": false,
     "nocache": true
 }
 ```
