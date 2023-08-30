@@ -43,9 +43,9 @@ The `zmq port` and `rpc port` has to be changed according to the node you select
 
 The `mini` variable selects on which sidechain you will mine. It is generaly recommended you keep that to true, unless you have at least 16 kh/s. Basically unless your a very good computer just stick to the mini sidechain.
 
-If you want to limit the ram requirements of your p2pool node you can set `lightmode` to true. The same applies to `nocache`.
+If you want to limit the ram requirements of your p2pool node you can set `lightmode` to true. 
 
-`norandomx` is a bit complicated since it will probably NOT work if you have selected a remote node. If you are mining with a remote node keep it to false.
+`norandomx` is a bit complicated since it will probably NOT work if you have selected a remote node. If you are mining with a remote node keep it to false. The same applies to `nocache`.
 
 # Remote nodes
 Sourced from [here](https://github.com/hinto-janai/gupax/blob/main/README.md)
