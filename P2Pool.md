@@ -1,0 +1,1 @@
+This document will go through how to use p2pool with MoneroOS
