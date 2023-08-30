@@ -34,8 +34,8 @@ Change the `address` variable to your own monero address.
 
 In the `host` you have two options:
 
-1. Choose a remote node.
-2. Point it to your existing monero node
+1. Choose a [remote node](https://github.com/4rkal/MoneroOS/wiki/P2Pool#remote-nodes)
+2. Point it to your [existing monero node](https://github.com/4rkal/MoneroOS/wiki/P2Pool#your-own-node)
 
 **NOTE: if you have a spare computer it is always recommended that you run a node!**
 
