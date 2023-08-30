@@ -27,7 +27,7 @@ The next file is the p2pool config file. It should be saved as `p2pool_config.js
     "mini": true,
     "lightmode": true,
     "norandomx": false,
-    "nocache": true
+    "nocache": false
 }
 ```
 Change the `address` variable to your own monero address. 
