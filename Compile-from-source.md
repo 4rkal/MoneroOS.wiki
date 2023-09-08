@@ -14,6 +14,8 @@
 
     - `sudo aui-mkiso -m 'img' moneroOS/`
 
+Note you can also add the --verbose flag to see a full log of what is happening.
+
 4. When complete you should see a new directory displayed. Use `cd` to navigate into that new directory where you should find the newly generated `.img` file. 
 
 5. Follow the directions within the above [Installation & Configuration](https://github.com/4rkal/MoneroOS/wiki/Installation) section to use your newly generated `.img` file. 
