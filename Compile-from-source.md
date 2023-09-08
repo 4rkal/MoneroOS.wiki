@@ -14,7 +14,7 @@
 
     - `sudo aui-mkiso -m 'img' moneroOS/`
 
-Note you can also add the --verbose flag to see a full log of what is happening.
+Note you can also add the `--verbose` flag to see a full log of what is happening.
 
 4. When complete you should see a new directory displayed. Use `cd` to navigate into that new directory where you should find the newly generated `.img` file. 
 
