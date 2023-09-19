@@ -22,6 +22,7 @@ These are the steps you have to follow
 2. Download [balenaEtcher](https://etcher.balena.io/).
 
 Note: This guide will show you how to flash the iso using balenaEtcher since it's pretty easy to use but you can use any other iso writing tool.
+
 3. Open balenaEtcher > Click on `Flash from file` , select the downloaded iso > Click on `Select target`, and select the usb drive you want to write to > Click on `Flash`.
 
 After that you will have to create a new NTFS partition to do that follow the steps bellow:
