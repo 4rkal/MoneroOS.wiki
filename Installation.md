@@ -33,9 +33,9 @@ After that you will have to create a new NTFS partition to do that follow the st
 4. Click on `Next`
 5. Select the desired size of the new partition (should be at least 20mb) . Click `Next`
 6. Assign any letter .Click `Next`
-7. In the format partition, select `Format this volume with the following settings`. In the `File system` select `NTFS` and in the `Volume label` type `NTFS`. Then click `Next` and `Finish`
+7. In the format partition, select `Format this volume with the following settings`. In the `File system` select `NTFS` and in the `Volume label` type `MoneroOS-NTFS`. Then click `Next` and `Finish`
 
-Now if you open your file manager you should see a device called NTFS followed by the drive letter you assigned. Now you have two choices
+Now if you open your file manager you should see a device called MoneroOS-NTFS followed by the drive letter you assigned. Now you have two choices
 
 1) Create a new configuration using [xmrig's config wizard](https://xmrig.com/wizard), and save it there, or just paste your current xmrig configuration file
 
@@ -47,11 +47,8 @@ Then restart your machine with the usb plugged in, and boot into MoneroOS
 
 - *Note: if while booting to MoneroOS you get stuck in some booting text just press enter two times*
 
-Once you have booted into MoneroOS you will have to do the following:
-1. Press `cntrl + c` to exit the status bar
-2. Type `./ntfs.sh` and follow the steps
+Once you have booted into MoneroOS you will be asked whether or not you want to copy all the data from the ntfs partition. Click yes
 
 That should start everything.
-- *Note: If you want to see the status bar again just click type `./bar.sh`*
 
 **Happy mining**
